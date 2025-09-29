@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Street - Mobile App Case Study | Isabelle Skoglund</title>
+    <meta name="description" content="Explore the Social Street mobile app case study - a comprehensive personal development and social skills building solution designed for modern users.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Case Study Specific Styles -->
+    <style>
+        .case-study-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 8rem 0 6rem;
+            color: white;
+            text-align: center;
+        }
+        
+        .case-study-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .case-study-hero .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .project-meta-tags {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .meta-tag {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .case-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        .content-section {
+            margin-bottom: 4rem;
+        }
+        
+        .content-section h2 {
+            font-size: 2.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+        
+        .content-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -0.5rem;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+        
+        .content-section h3 {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin: 2rem 0 1rem;
+        }
+        
+        .content-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .feature-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h4 {
+            font-size: 1.3rem;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+        
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: var(--accent-color);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        .cta-section {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+        
+        .back-to-portfolio {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .back-to-portfolio:hover {
+            color: var(--text-primary);
+        }
+        
+        @media (max-width: 768px) {
+            .case-study-hero {
+                padding: 6rem 0 4rem;
+            }
+            
+            .case-study-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .case-study-hero .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .case-content {
+                padding: 3rem 1rem;
+            }
+            
+            .content-section h2 {
+                font-size: 2rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-meta-tags {
+                gap: 0.5rem;
+            }
+            
+            .meta-tag {
+                font-size: 0.8rem;
+                padding: 0.4rem 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>IS</span>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="case-study-hero">
+        <div class="container">
+            <a href="index.html#projects" class="back-to-portfolio">
+                <i class="fas fa-arrow-left"></i>
+                Back to Portfolio
+            </a>
+            <h1>Social Street</h1>
+            <p class="subtitle">A comprehensive mobile app for personal development and social skills building, designed to help users build confidence and create meaningful connections.</p>
+            <div class="project-meta-tags">
+                <span class="meta-tag">Mobile App</span>
+                <span class="meta-tag">UI/UX Design</span>
+                <span class="meta-tag">2025</span>
+                <span class="meta-tag">Social Skills</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="case-content">
+        <!-- Project Overview -->
+        <section class="content-section">
+            <h2>Project Overview</h2>
+            <p>Social Street is a modern mobile application designed to revolutionize personal development and social skills building. The app combines intuitive design with powerful functionality to help users build confidence, develop social skills, and achieve their personal growth goals.</p>
+            <p>This project showcases my ability to create user-centered designs that solve real-world problems while maintaining aesthetic appeal and usability across different user demographics.</p>
+        </section>
+
+        <!-- Objectives -->
+        <section class="content-section">
+            <h2>Project Objectives</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-target"></i>
+                    </div>
+                    <h4>Build Social Confidence</h4>
+                    <p>Create an intuitive interface that makes social skill development effortless and engaging for users of all confidence levels.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Provide Actionable Insights</h4>
+                    <p>Deliver meaningful analytics and visualizations that help users understand their spending patterns and make informed decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Ensure Mobile-First Experience</h4>
+                    <p>Design a responsive, mobile-optimized experience that works seamlessly across all devices and screen sizes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features -->
+        <section class="content-section">
+            <h2>Key Features</h2>
+            
+            <h3>Interactive Social Challenges</h3>
+            <p>The app features an intelligent challenge system that learns from user behavior and automatically suggests personalized social challenges. Users can quickly engage with challenges through multiple interaction methods including voice responses, photo sharing, and manual progress tracking.</p>
+            
+            <h3>Confidence Building</h3>
+            <p>Comprehensive confidence-building tools allow users to set daily, weekly, or custom personal growth periods. The app provides real-time encouragement when approaching comfort zones and suggests growth opportunities based on social interaction patterns.</p>
+            
+            <h3>Visual Analytics</h3>
+            <p>Interactive charts and graphs provide clear insights into spending habits. Users can view data across different time periods and categories, making it easy to identify trends and opportunities for savings.</p>
+            
+            <h3>Goal Setting & Achievement</h3>
+            <p>The app includes a goal-setting feature that helps users work toward specific social objectives, whether it's making new friends, improving communication skills, or building leadership abilities. Progress tracking and milestone celebrations keep users motivated.</p>
+        </section>
+
+        <!-- Technology Stack -->
+        <section class="content-section">
+            <h2>Technology & Tools</h2>
+            <p>This project utilized modern design and development tools to ensure a high-quality user experience:</p>
+            <div class="tech-stack">
+                <span class="tech-item">Figma</span>
+                <span class="tech-item">Adobe Creative Suite</span>
+                <span class="tech-item">Sketch</span>
+                <span class="tech-item">Principle</span>
+                <span class="tech-item">InVision</span>
+                <span class="tech-item">User Research</span>
+                <span class="tech-item">Prototyping</span>
+                <span class="tech-item">Usability Testing</span>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <h3>Interested in Learning More?</h3>
+            <p>I'd love to discuss this project in detail and share insights about the design process, user research findings, and technical implementation.</p>
+            <a href="index.html#contact" class="btn btn-primary">Get in Touch</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Isabelle Skoglund</h3>
+                    <p>Creating digital experiences that make a difference.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Isabelle Skoglund. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
